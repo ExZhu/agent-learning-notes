@@ -1,0 +1,103 @@
+{
+  "2-3": {
+    "1": {
+      "model_turns": 8,
+      "tool_calls": 11,
+      "discover_tools": 0,
+      "load_skill": 0,
+      "map_searches": 3,
+      "poi_details": 3,
+      "walking_queries": 2,
+      "save_plan": 1,
+      "read_plan": 2,
+      "total_prompt_tokens": 75416,
+      "total_completion_tokens": 1877,
+      "total_tokens": 77293,
+      "route_total_meters": 2662,
+      "route_duration_seconds": 2130,
+      "kept_all_three_locations": true,
+      "saved_and_read_back": true,
+      "itinerary_sha256": "7c9c4653924e6721d99c5bd85d317e83fd29726443e3e1e629583a993ac96220"
+    }
+  },
+  "2-4": {
+    "1": {
+      "model_turns": 7,
+      "tool_calls": 11,
+      "discover_tools": 0,
+      "load_skill": 0,
+      "map_searches": 3,
+      "poi_details": 3,
+      "walking_queries": 2,
+      "save_plan": 1,
+      "read_plan": 2,
+      "total_prompt_tokens": 65355,
+      "total_completion_tokens": 1694,
+      "total_tokens": 67049,
+      "route_total_meters": 2662,
+      "route_duration_seconds": 2130,
+      "kept_all_three_locations": true,
+      "saved_and_read_back": true,
+      "itinerary_sha256": "f6fa1845382239c7b27fa1031f88e0ab7878a6953edd28ce65fd99a379e11d09"
+    },
+    "2": {
+      "model_turns": 9,
+      "tool_calls": 12,
+      "discover_tools": 0,
+      "load_skill": 1,
+      "map_searches": 3,
+      "poi_details": 3,
+      "walking_queries": 2,
+      "save_plan": 1,
+      "read_plan": 2,
+      "total_prompt_tokens": 86071,
+      "total_completion_tokens": 2365,
+      "total_tokens": 88436,
+      "route_total_meters": 2662,
+      "route_duration_seconds": 2130,
+      "kept_all_three_locations": true,
+      "saved_and_read_back": true,
+      "itinerary_sha256": "022291859c226c5a0a0aada938bbdaec3b86defb42265d36b687b4043aa712de"
+    }
+  },
+  "2-5": {
+    "1": {
+      "model_turns": 11,
+      "tool_calls": 12,
+      "discover_tools": 0,
+      "load_skill": 1,
+      "map_searches": 3,
+      "poi_details": 3,
+      "walking_queries": 2,
+      "save_plan": 1,
+      "read_plan": 2,
+      "total_prompt_tokens": 101433,
+      "total_completion_tokens": 2400,
+      "total_tokens": 103833,
+      "route_total_meters": 2662,
+      "route_duration_seconds": 2130,
+      "kept_all_three_locations": true,
+      "saved_and_read_back": true,
+      "itinerary_sha256": "42e1f324e03dab0d516f8585a4e7f9003b859ac8ae81d07278e256a4fdb9eba8"
+    },
+    "2": {
+      "model_turns": 12,
+      "tool_calls": 15,
+      "discover_tools": 2,
+      "load_skill": 1,
+      "map_searches": 3,
+      "poi_details": 3,
+      "walking_queries": 2,
+      "save_plan": 1,
+      "read_plan": 3,
+      "total_prompt_tokens": 117947,
+      "total_completion_tokens": 2980,
+      "total_tokens": 120927,
+      "route_total_meters": 2662,
+      "route_duration_seconds": 2130,
+      "kept_all_three_locations": true,
+      "saved_and_read_back": true,
+      "itinerary_sha256": "aee5ab9a5897f6d2c77c1e39d6ef9b19b75921799fc05851482b7c42ee101d0a"
+    }
+  }
+}
