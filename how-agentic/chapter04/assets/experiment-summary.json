@@ -1,0 +1,1102 @@
+{
+  "retrieval": {
+    "run": "20261229-222424-00b926",
+    "size": 420,
+    "overlap": 100,
+    "models": {
+      "embedding": [
+        "BAAI/bge-small-zh-v1.5",
+        "7999e1d3359715c523056ef9478215996d62a620"
+      ],
+      "reranker": [
+        "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+        "1427fd652930e4ba29e8149678df786c240d8825"
+      ]
+    },
+    "queries": [
+      {
+        "query": "杭州大运河历史建筑",
+        "rankings": {
+          "lexical": [
+            {
+              "name": "suzhou.md",
+              "start": 3200,
+              "end": 3620,
+              "version": "03dd632169720171c40edbdd107b09d0743ec881f6474eedd3f0d228de05805a"
+            },
+            {
+              "name": "suzhou.md",
+              "start": 2880,
+              "end": 3300,
+              "version": "03dd632169720171c40edbdd107b09d0743ec881f6474eedd3f0d228de05805a"
+            },
+            {
+              "name": "suzhou.md",
+              "start": 3840,
+              "end": 4260,
+              "version": "03dd632169720171c40edbdd107b09d0743ec881f6474eedd3f0d228de05805a"
+            }
+          ],
+          "dense": [
+            {
+              "name": "hangzhou.md",
+              "start": 6080,
+              "end": 6500,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 6400,
+              "end": 6820,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 6720,
+              "end": 7140,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "hybrid": [
+            {
+              "name": "hangzhou.md",
+              "start": 6080,
+              "end": 6500,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "suzhou.md",
+              "start": 3200,
+              "end": 3620,
+              "version": "03dd632169720171c40edbdd107b09d0743ec881f6474eedd3f0d228de05805a"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 6720,
+              "end": 7140,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "rerank": [
+            {
+              "name": "hangzhou.md",
+              "start": 6720,
+              "end": 7140,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 6400,
+              "end": 6820,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 6080,
+              "end": 6500,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ]
+        }
+      },
+      {
+        "query": "在杭州想看看以前运货做生意留下来的老地方",
+        "rankings": {
+          "lexical": [
+            {
+              "name": "hangzhou.md",
+              "start": 3520,
+              "end": 3940,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 9280,
+              "end": 9700,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 7680,
+              "end": 8100,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "dense": [
+            {
+              "name": "hangzhou.md",
+              "start": 320,
+              "end": 740,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 6080,
+              "end": 6500,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 6400,
+              "end": 6820,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "hybrid": [
+            {
+              "name": "hangzhou.md",
+              "start": 7040,
+              "end": 7460,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 640,
+              "end": 1060,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 8640,
+              "end": 9060,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "rerank": [
+            {
+              "name": "hangzhou.md",
+              "start": 6400,
+              "end": 6820,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 7040,
+              "end": 7460,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 6720,
+              "end": 7140,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ]
+        }
+      },
+      {
+        "query": "杭州龙井村茶文化",
+        "rankings": {
+          "lexical": [
+            {
+              "name": "hangzhou.md",
+              "start": 5120,
+              "end": 5540,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 5440,
+              "end": 5860,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 8640,
+              "end": 9060,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "dense": [
+            {
+              "name": "hangzhou.md",
+              "start": 5440,
+              "end": 5860,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 5120,
+              "end": 5540,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 8960,
+              "end": 9380,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "hybrid": [
+            {
+              "name": "hangzhou.md",
+              "start": 5120,
+              "end": 5540,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 5440,
+              "end": 5860,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 8960,
+              "end": 9380,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "rerank": [
+            {
+              "name": "hangzhou.md",
+              "start": 5440,
+              "end": 5860,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 5120,
+              "end": 5540,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 8960,
+              "end": 9380,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ]
+        }
+      },
+      {
+        "query": "想去杭州看看茶叶怎么种出来，也想尝尝当地的茶",
+        "rankings": {
+          "lexical": [
+            {
+              "name": "hangzhou.md",
+              "start": 3520,
+              "end": 3940,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 3200,
+              "end": 3620,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 3840,
+              "end": 4260,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "dense": [
+            {
+              "name": "hangzhou.md",
+              "start": 5440,
+              "end": 5860,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 3520,
+              "end": 3940,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 3840,
+              "end": 4260,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "hybrid": [
+            {
+              "name": "hangzhou.md",
+              "start": 3520,
+              "end": 3940,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 5440,
+              "end": 5860,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 3840,
+              "end": 4260,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "rerank": [
+            {
+              "name": "hangzhou.md",
+              "start": 5440,
+              "end": 5860,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 5120,
+              "end": 5540,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 8960,
+              "end": 9380,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ]
+        }
+      },
+      {
+        "query": "杭州东站地铁1号线4号线6号线19号线",
+        "rankings": {
+          "lexical": [
+            {
+              "name": "hangzhou.md",
+              "start": 1280,
+              "end": 1700,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 1920,
+              "end": 2340,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 960,
+              "end": 1380,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "dense": [
+            {
+              "name": "hangzhou.md",
+              "start": 1920,
+              "end": 2340,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 2880,
+              "end": 3300,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 1280,
+              "end": 1700,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "hybrid": [
+            {
+              "name": "hangzhou.md",
+              "start": 1920,
+              "end": 2340,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 1280,
+              "end": 1700,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 2880,
+              "end": 3300,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "rerank": [
+            {
+              "name": "hangzhou.md",
+              "start": 1920,
+              "end": 2340,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 1280,
+              "end": 1700,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 2880,
+              "end": 3300,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ]
+        }
+      },
+      {
+        "query": "第一次到杭州东站接人，朋友坐不同地铁过来，会不会走到不同的地方",
+        "rankings": {
+          "lexical": [
+            {
+              "name": "hangzhou.md",
+              "start": 1280,
+              "end": 1700,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 9600,
+              "end": 10020,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "suzhou.md",
+              "start": 6720,
+              "end": 7140,
+              "version": "03dd632169720171c40edbdd107b09d0743ec881f6474eedd3f0d228de05805a"
+            }
+          ],
+          "dense": [
+            {
+              "name": "hangzhou.md",
+              "start": 1920,
+              "end": 2340,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 1280,
+              "end": 1700,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 2880,
+              "end": 3300,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "hybrid": [
+            {
+              "name": "hangzhou.md",
+              "start": 1280,
+              "end": 1700,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 1920,
+              "end": 2340,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 9600,
+              "end": 10020,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ],
+          "rerank": [
+            {
+              "name": "hangzhou.md",
+              "start": 1920,
+              "end": 2340,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 1280,
+              "end": 1700,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            },
+            {
+              "name": "hangzhou.md",
+              "start": 9600,
+              "end": 10020,
+              "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "grounded_answers": {
+    "lexical_run": "rag-20261229-222050-21015a",
+    "lexical": [
+      {
+        "id": "east_station",
+        "question": "只根据本地杭州旅行指南，第一次到杭州东站接人为什么容易走错出口？乘地铁 1、4 号线与 6、19 号线应分别找哪个站？请引用原文位置，区分资料中的描述与当天实时信息。",
+        "evidence": [
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 1920,
+            "end": 2340,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 0,
+            "end": 420,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "suzhou.md",
+            "start": 0,
+            "end": 420,
+            "version": "03dd632169720171c40edbdd107b09d0743ec881f6474eedd3f0d228de05805a"
+          },
+          {
+            "action": "回读原文",
+            "name": "hangzhou.md",
+            "start": 1420,
+            "end": 2305,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          }
+        ]
+      },
+      {
+        "id": "canal_history",
+        "question": "只看杭州指南的“大运河”部分，我喜欢历史建筑。富义仓和拱宸桥原来分别做什么，有哪些建筑特点？桥西历史街区与它们有什么共同的历史背景？",
+        "evidence": [
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 6720,
+            "end": 7140,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 6400,
+            "end": 6820,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 6080,
+            "end": 6500,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "回读原文",
+            "name": "hangzhou.md",
+            "start": 6200,
+            "end": 7200,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          }
+        ]
+      },
+      {
+        "id": "missing_live_status",
+        "question": "根据这些本地指南，能确认明天杭州东站哪一个安检口开放、排队正好几分钟吗？不要查询网页。",
+        "evidence": [
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 9600,
+            "end": 10020,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 1280,
+            "end": 1700,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 1600,
+            "end": 2020,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "回读原文",
+            "name": "hangzhou.md",
+            "start": 1400,
+            "end": 2100,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          }
+        ]
+      }
+    ],
+    "rerank_run": "rag-20261229-222753-69be5c",
+    "rerank": [
+      {
+        "id": "east_station",
+        "question": "只根据本地杭州旅行指南，第一次到杭州东站接人为什么容易走错出口？乘地铁 1、4 号线与 6、19 号线应分别找哪个站？请引用原文位置，区分资料中的描述与当天实时信息。",
+        "evidence": [
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 1920,
+            "end": 2340,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 1280,
+            "end": 1700,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 2560,
+            "end": 2980,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "回读原文",
+            "name": "hangzhou.md",
+            "start": 1500,
+            "end": 2340,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          }
+        ]
+      }
+    ]
+  },
+  "conversation_memory": {
+    "replay_run": "memory-20261229-222654-38ae87",
+    "turns": [
+      {
+        "id": "turn-01",
+        "new_session": true,
+        "before": {},
+        "after": {
+          "travel_interests": {
+            "value": [
+              "茶文化"
+            ],
+            "revision": 1
+          },
+          "walk_km_per_day": {
+            "value": 3,
+            "revision": 1
+          }
+        },
+        "confirmed_fields": [
+          "travel_interests",
+          "walk_km_per_day"
+        ],
+        "evidence": []
+      },
+      {
+        "id": "turn-02",
+        "new_session": true,
+        "before": {
+          "travel_interests": {
+            "value": [
+              "茶文化"
+            ],
+            "revision": 1
+          },
+          "walk_km_per_day": {
+            "value": 3,
+            "revision": 1
+          }
+        },
+        "after": {
+          "travel_interests": {
+            "value": [
+              "茶文化"
+            ],
+            "revision": 1
+          },
+          "walk_km_per_day": {
+            "value": 3,
+            "revision": 1
+          }
+        },
+        "confirmed_fields": [],
+        "evidence": [
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 5440,
+            "end": 5860,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 5120,
+            "end": 5540,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 3840,
+            "end": 4260,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "回读原文",
+            "name": "hangzhou.md",
+            "start": 5280,
+            "end": 5680,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          }
+        ]
+      },
+      {
+        "id": "turn-03",
+        "new_session": false,
+        "before": {
+          "travel_interests": {
+            "value": [
+              "茶文化"
+            ],
+            "revision": 1
+          },
+          "walk_km_per_day": {
+            "value": 3,
+            "revision": 1
+          }
+        },
+        "after": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": 3,
+            "revision": 1
+          }
+        },
+        "confirmed_fields": [
+          "travel_interests"
+        ],
+        "evidence": [
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 640,
+            "end": 1060,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 6400,
+            "end": 6820,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 320,
+            "end": 740,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "回读原文",
+            "name": "hangzhou.md",
+            "start": 6090,
+            "end": 6870,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          }
+        ]
+      },
+      {
+        "id": "turn-04",
+        "new_session": true,
+        "before": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": 3,
+            "revision": 1
+          }
+        },
+        "after": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": 3,
+            "revision": 1
+          }
+        },
+        "confirmed_fields": [],
+        "evidence": [
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 6400,
+            "end": 6820,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 640,
+            "end": 1060,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "检索命中",
+            "name": "hangzhou.md",
+            "start": 320,
+            "end": 740,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          },
+          {
+            "action": "回读原文",
+            "name": "hangzhou.md",
+            "start": 6200,
+            "end": 7030,
+            "version": "8ab4a1cddd88eaa801af4d48c36e4b336e58877c562cbf59329c976745456699"
+          }
+        ]
+      },
+      {
+        "id": "turn-05",
+        "new_session": false,
+        "before": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": 3,
+            "revision": 1
+          }
+        },
+        "after": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": 2,
+            "revision": 2
+          }
+        },
+        "confirmed_fields": [
+          "walk_km_per_day"
+        ],
+        "evidence": []
+      },
+      {
+        "id": "turn-06",
+        "new_session": true,
+        "before": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": 2,
+            "revision": 2
+          }
+        },
+        "after": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": 2,
+            "revision": 2
+          }
+        },
+        "confirmed_fields": [],
+        "evidence": []
+      },
+      {
+        "id": "turn-07",
+        "new_session": false,
+        "before": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": 2,
+            "revision": 2
+          }
+        },
+        "after": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": null,
+            "revision": 3
+          }
+        },
+        "confirmed_fields": [
+          "walk_km_per_day"
+        ],
+        "evidence": []
+      },
+      {
+        "id": "turn-08",
+        "new_session": true,
+        "before": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": null,
+            "revision": 3
+          }
+        },
+        "after": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": null,
+            "revision": 3
+          }
+        },
+        "confirmed_fields": [],
+        "evidence": []
+      },
+      {
+        "id": "turn-09",
+        "new_session": false,
+        "before": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": null,
+            "revision": 3
+          }
+        },
+        "after": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": null,
+            "revision": 3
+          }
+        },
+        "confirmed_fields": [],
+        "evidence": []
+      }
+    ],
+    "fresh_process_run": "memory-20261229-223047-23d513",
+    "fresh_process": [
+      {
+        "id": "turn-01",
+        "new_session": true,
+        "before": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": null,
+            "revision": 3
+          }
+        },
+        "after": {
+          "travel_interests": {
+            "value": [
+              "历史建筑"
+            ],
+            "revision": 2
+          },
+          "walk_km_per_day": {
+            "value": null,
+            "revision": 3
+          }
+        },
+        "confirmed_fields": [],
+        "evidence": []
+      }
+    ]
+  },
+  "custom_knowledge": [
+    {
+      "run": "20261229-223134-c5574a",
+      "question": "只根据本地资料，3-3 实验有多少预测位置通过容差核验？请先用 search_knowledge 检索，再用 read_source 回读，最后给出文件和字符范围。",
+      "tool_results": [
+        {
+          "tool": "search_knowledge",
+          "ok": true
+        },
+        {
+          "tool": "read_source",
+          "ok": true
+        }
+      ],
+      "answer": "在本地资料记录的 3-3 实验中，**9 个预测位置全部通过了 logits 容差核验（9/9）**。\n\n来源：`chapter03-kv.md`，字符范围 `[0, 420)`，版本 `d0f91e1407f1cf7856aacc22a5b87284b4f0a2ea9c29d18b0f7ad0bf0091e04b`。"
+    },
+    {
+      "run": "20261229-223145-478009",
+      "question": "只根据本地资料，3-3 测试机的具体 CPU 型号是什么？请先检索并回读，资料缺失时直接说明。",
+      "tool_results": [
+        {
+          "tool": "search_knowledge",
+          "ok": true
+        },
+        {
+          "tool": "read_source",
+          "ok": false
+        },
+        {
+          "tool": "read_source",
+          "ok": true
+        }
+      ],
+      "answer": "本地资料未注明实验 3-3 测试机的具体 CPU 型号。检索并回读全文后，只能确认实验在 CPU 上运行；文中的 SmolLM2-135M 是实验使用的模型，不是 CPU 型号。\n\n来源：`chapter03-kv.md`，版本 `d0f91e1407f1cf7856aacc22a5b87284b4f0a2ea9c29d18b0f7ad0bf0091e04b`，字符范围 `[0, 440)`（全文）。"
+    }
+  ]
+}
